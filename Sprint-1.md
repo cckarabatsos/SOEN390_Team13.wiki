@@ -15,3 +15,12 @@ Duration : 60 minutes
 
 - Decide on the direction of the project
 - Split the tasks for the project
+
+Meeting on 21th of Jan. 2023
+================================
+
+Attended by : All team members
+Duration : 45 minutes
+
+- Updates on the work that was done by all team members
+- Updated tasks on github according to what is done
