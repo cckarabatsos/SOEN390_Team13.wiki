@@ -24,3 +24,12 @@ Duration : 45 minutes
 
 - Updates on the work that was done by all team members
 - Updated tasks on github according to what is done
+
+Meeting on 31st of Jan. 2023
+================================
+
+Attended by : All team members
+Duration : 45 minutes
+
+- Presentation of sprint 1 deliverables 
+- Sprint 2 preparation
