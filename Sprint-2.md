@@ -14,3 +14,15 @@ Duration : 15 minutes
 - Discussed task distribution
 - Discussed Expectations for next meeting
 
+Meeting on 11th of Feb. 2023
+================================
+
+Attended by: All team members
+Duration : 30 minutes
+- Discussed Sprint 2 deliverables
+- Discussed task distribution
+- Discussed current issues for sprint 2
+- Discussed individual task progression 
+- Set internal deadline for issues for mobile development (14th Feb)
+
+
