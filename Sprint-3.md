@@ -9,3 +9,12 @@ Duration : 45 minutes
 - Discussing UI redesign
 - Redistributed task association for Front-end development
 - Modified team structure
+
+Meeting on 25th of Feb. 2023
+================================
+
+Attended by: All team members
+Duration : 45 minutes
+- Talking about the resolve sprint 2 message deadline and progress
+- Added new issues according to old bugs
+- Discussing inner progress
