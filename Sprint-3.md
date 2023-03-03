@@ -14,7 +14,14 @@ Meeting on 25th of Feb. 2023
 ================================
 
 Attended by: All team members
-Duration : 45 minutes
+Duration: 45 minutes
 - Talking about the resolve sprint 2 message deadline and progress
 - Added new issues according to old bugs
 - Discussing inner progress
+
+Meeting on 25th of Feb. 2023
+================================
+Duration: 1 hour
+- Tracking sprint 2 bugs progress
+- talking about the company entity implementation 
+- Discussing Seach feature (universal or page related search)
