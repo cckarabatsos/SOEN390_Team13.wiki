@@ -19,7 +19,7 @@ Duration: 45 minutes
 - Added new issues according to old bugs
 - Discussing inner progress
 
-Meeting on 25th of Feb. 2023
+Meeting on 2nd of March. 2023
 ================================
 Duration: 1 hour
 - Tracking sprint 2 bugs progress
